@@ -547,7 +547,7 @@ def render_budgets_tab(db: FinanceDB, currency_code: str) -> None:
                         st.success(f"Copied {copied} budget(s) from {src_month} to {budget_month}.")
                         st.rerun()
 
-  st.subheader(f"Set Budget for {budget_month}")
+    st.subheader(f"Set Budget for {budget_month}")
     with st.container(border=True):
         b1, b2, b3 = st.columns([1.2, 1, 0.8])
         expense_cats = db.get_categories("expense")
