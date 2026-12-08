@@ -547,7 +547,7 @@ def render_budgets_tab(db: FinanceDB, currency_code: str) -> None:
                         st.success(f"Copied {copied} budget(s) from {src_month} to {budget_month}.")
                         st.rerun()
 
-    st.subheader(f"Set Budget for {budget_month}")
+  st.subheader(f"Set Budget for {budget_month}")
     with st.container(border=True):
         b1, b2, b3 = st.columns([1.2, 1, 0.8])
         expense_cats = db.get_categories("expense")
@@ -578,7 +578,11 @@ def render_budgets_tab(db: FinanceDB, currency_code: str) -> None:
     if not progress:
         st.info(f"No budgets configured for {budget_month} yet. Set a limit above to track spending progress.")
     else:
-        st.plotly_chart(build_budget_comparison_chart(progress, currency_code), use_container_width=True)
+        st.plotly_chart(
+            build_budget_comparison_chart(progress, currency_code),
+            use_container_width=True,
+            key="budget_comparison_chart",
+        )
         for item in progress:
             pill_cls = {"on_track": "pill-ok", "warning": "pill-warn", "exceeded": "pill-over"}[item.status]
             pill_label = {"on_track": "On Track", "warning": "Near Limit", "exceeded": "Over Budget"}[item.status]
