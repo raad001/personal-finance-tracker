@@ -21,6 +21,23 @@ No bank logins, no cloud accounts, and no external APIs—your financial data st
 
 ---
 
+## Quick Start for First-Time Users
+
+New to **TakaTrack**? You don't need an account or complex setup to start—follow these steps to get comfortable in a few minutes:
+
+1. **Choose Your Currency and Month**
+   - Confirm your currency (**BDT** is ready out of the box) and select the month you want to track.
+2. **Add a Few Starter Transactions**
+   - Log 3–5 recent everyday expenses or income items first—choose the type (`expense` or `income`), pick a category, enter the amount, and save.
+   - Review the list to see how entries appear and where to manage them.
+3. **Set Budgets for Your Top Categories**
+   - Open the **Budgets** tab and set monthly limits for 2–3 key expense categories to start.
+   - Moving into a new month? Use the budget copy feature to carry over last month's limits instead of starting from scratch.
+4. **Check Budget Utilization Regularly**
+   - View the comparison chart and per-category progress bars to see how much you've spent, what percentage of your limit is used, and how much remains.
+5. **Keep a Lightweight Routine**
+   - Log transactions every couple of days and check **Budget Utilization** once or twice a week, then adjust next month's limits based on what actually happened.
+
 ## 🚀 Quick Start
 
 ### 1. Clone the repository
